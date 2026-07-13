@@ -8,7 +8,7 @@ of JavaScript, so it can be hosted for free on GitHub Pages.
 
 - Big hero with the shop sign and a live "open now / closed" status
 - The Shop (about) section with the interior photo
-- Services (classic barber stuff for men and kids)
+- Services (classic barber services for men and kids)
 - Gallery of 10 photos with a click to enlarge lightbox
 - Reviews pulled from the Google listing (4.9 stars)
 - Visit section with hours, contact info and a Google Map (no API key)

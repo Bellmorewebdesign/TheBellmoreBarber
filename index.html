@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Bellmore Barber | Barbershop in Bellmore, NY</title>
+  <meta name="description" content="The Bellmore Barber is a modern neighborhood barbershop in Bellmore, NY. Clean fades, classic cuts, beard trims and great cuts for kids. Walk ins welcome." />
+
+  <!-- Open Graph so it looks good when you share the link -->
+  <meta property="og:title" content="The Bellmore Barber" />
+  <meta property="og:description" content="Fresh cuts in the heart of Bellmore, NY. Walk ins welcome." />
+  <meta property="og:image" content="Exterior_bellmore-barber.png" />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon uses the sign logo -->
+  <link rel="icon" type="image/png" href="BellmoreBarber-lo_transgo.png" />
+
+  <!-- Fonts. Poppins is geometric like the sign, Inter is clean for reading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a href="#top" class="nav-logo" aria-label="The Bellmore Barber home">
+        <img src="BellmoreBarber-lo_transgo.png" alt="The Bellmore Barber" />
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">The Shop</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+        <a href="tel:+15164309067" class="nav-call">Call Us</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <img class="hero-sign" src="BellmoreBarber-lo_transgo.png" alt="The Bellmore Barber sign" />
+      <p class="hero-tag">Fresh cuts in the heart of Bellmore.</p>
+      <div class="hero-badges">
+        <span class="badge">★ 4.9 on Google</span>
+        <span class="badge">73 reviews</span>
+        <span class="badge">Walk ins welcome</span>
+      </div>
+      <div class="hero-buttons">
+        <a href="tel:+15164309067" class="btn btn-gold">Call The Shop</a>
+        <a href="#visit" class="btn btn-outline">Get Directions</a>
+      </div>
+      <p class="hero-status" id="heroStatus">Checking hours...</p>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT / THE SHOP ===================== -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="eyebrow">The Shop</span>
+        <h2>A real neighborhood barbershop</h2>
+        <p>The Bellmore Barber opened up in 2022 and it is honestly one of the best spots on Long Island to get a cut. Right on Merrick Road, the shop has that old school barbershop feel but everything is clean and new.</p>
+        <p>You walk in and there is white subway tile, warm wood floors, vintage barber chairs and those cool green pendant lights hanging over the mirrors. It just feels like a place where you can chill, talk, and walk out looking sharp.</p>
+        <p>We are super good with kids too, so bring the little guys in for their first cut. No appointment needed, just walk in whenever we are open.</p>
+        <ul class="about-facts">
+          <li><strong>Est. 2022</strong><span>Bellmore, NY</span></li>
+          <li><strong>4.9 ★</strong><span>73 Google reviews</span></li>
+          <li><strong>Walk ins</strong><span>Always welcome</span></li>
+        </ul>
+      </div>
+      <div class="about-photo">
+        <img src="Interior_bellmoreBarber.png" alt="Inside The Bellmore Barber with vintage chairs and subway tile" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What We Do</span>
+        <h2>Services</h2>
+        <p class="section-sub">All the classic barber stuff for men and kids. Just walk in or give us a call, we will take care of you.</p>
+      </div>
+
+      <!-- Prices are not shown here on purpose. If you want to add prices,
+           just put them inside the <span class="svc-price"> tags below. -->
+      <div class="svc-grid">
+        <div class="svc-card">
+          <h3>Haircut</h3>
+          <p>A clean classic cut done how you want it. Scissors, clippers, whatever the look needs.</p>
+          <span class="svc-price"><!-- e.g. $30 --></span>
+        </div>
+        <div class="svc-card">
+          <h3>Skin Fade</h3>
+          <p>Low, mid or high fade blended down super smooth. This is what we do best.</p>
+          <span class="svc-price"></span>
+        </div>
+        <div class="svc-card">
+          <h3>Kids Haircut</h3>
+          <p>We are really good with kids, even the first timers. Patient and quick so nobody freaks out.</p>
+          <span class="svc-price"></span>
+        </div>
+        <div class="svc-card">
+          <h3>Beard Trim</h3>
+          <p>Shape it up and clean the lines so your beard looks sharp and even.</p>
+          <span class="svc-price"></span>
+        </div>
+        <div class="svc-card">
+          <h3>Hot Towel Shave</h3>
+          <p>Old school straight razor shave with a hot towel. Smoothest shave you will get.</p>
+          <span class="svc-price"></span>
+        </div>
+        <div class="svc-card">
+          <h3>Head Shave</h3>
+          <p>Full head shave done clean with a razor finish so it looks smooth.</p>
+          <span class="svc-price"></span>
+        </div>
+        <div class="svc-card">
+          <h3>Line Up / Edge Up</h3>
+          <p>Quick clean up on your hairline and edges to keep your cut looking fresh.</p>
+          <span class="svc-price"></span>
+        </div>
+        <div class="svc-card">
+          <h3>Cut &amp; Beard Combo</h3>
+          <p>Get the haircut and the beard done together so everything matches up.</p>
+          <span class="svc-price"></span>
+        </div>
+      </div>
+      <p class="svc-note">Prices are set in the shop. Just call <a href="tel:+15164309067">(516) 430-9067</a> or walk in and we will hook you up.</p>
+    </div>
+  </section>
+
+  <!-- ===================== CINEMATIC BREAK ===================== -->
+  <section class="cine">
+    <div class="cine-img">
+      <img src="Haircute_backside.png" alt="Clean tapered haircut from the back" loading="lazy" />
+    </div>
+    <div class="cine-text">
+      <span class="eyebrow light">The Details</span>
+      <h2>Every cut, dialed in</h2>
+      <p>We take our time and clean up every line so you leave looking your best. No rushing, no half jobs. Just a solid cut every single time.</p>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Work</span>
+        <h2>Gallery</h2>
+        <p class="section-sub">Some of the cuts and the shop. More coming soon.</p>
+      </div>
+
+      <!-- Drop your 10 photos in the /gallery folder named
+           gallery-1.jpg ... gallery-10.jpg (read gallery/README.md) -->
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- filled in by js/main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- lightbox for the gallery -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+    <img id="lightboxImg" src="" alt="Gallery photo" />
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next">&#8250;</button>
+  </div>
+
+  <!-- ===================== REVIEWS ===================== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow light">What People Say</span>
+        <h2>Reviews</h2>
+        <div class="rev-score">
+          <span class="rev-num">4.9</span>
+          <span class="rev-stars" aria-label="4.9 out of 5 stars">★★★★★</span>
+          <span class="rev-count">73 Google reviews</span>
+        </div>
+      </div>
+
+      <div class="rev-grid">
+        <blockquote class="rev-card">
+          <div class="rev-stars sm">★★★★★</div>
+          <p>I brought my one year old son for his first haircut. Danny was amazing. He was patient and kind and my son looks amazing. I will definitely be back.</p>
+          <cite>Lisa Briordy</cite>
+        </blockquote>
+        <blockquote class="rev-card">
+          <div class="rev-stars sm">★★★★★</div>
+          <p>I was greeted by Nick and received the best haircut fade with a nice tight shape up. It is reassuring to know that Bellmore has master barbers.</p>
+          <cite>Jeffrey Ruiz</cite>
+        </blockquote>
+        <blockquote class="rev-card">
+          <div class="rev-stars sm">★★★★★</div>
+          <p>I found my new barber. Brand new shop, amazing and attentive service. I have never seen a shop cater to their clientele the way they do here.</p>
+          <cite>Ricky Kennedy</cite>
+        </blockquote>
+        <blockquote class="rev-card">
+          <div class="rev-stars sm">★★★★★</div>
+          <p>World class cuts for every age. The Haim family are some of the kindest people I have met. The shop is very clean and has a great open set up.</p>
+          <cite>Jacob Adler</cite>
+        </blockquote>
+        <blockquote class="rev-card">
+          <div class="rev-stars sm">★★★★★</div>
+          <p>Great place, nice atmosphere and staff was knowledgeable and friendly. They asked my son what he wanted and did exactly what he asked.</p>
+          <cite>Nicole Macchio</cite>
+        </blockquote>
+        <blockquote class="rev-card">
+          <div class="rev-stars sm">★★★★★</div>
+          <p>Bellmore really needed a place like this in town. The owners went above and beyond. Reasonable prices and a high quality cut. I will definitely be back.</p>
+          <cite>Ryan Quigley</cite>
+        </blockquote>
+      </div>
+
+      <div class="rev-kid">
+        <img src="Happy_customer_kid.png" alt="Happy kid holding a Bellmore Barber card after his haircut" loading="lazy" />
+        <div class="rev-kid-text">
+          <h3>Great with kids</h3>
+          <p>Tons of our reviews are from parents bringing their boys in. First haircuts, big boy haircuts, all of it. We keep it quick and easy so everybody leaves smiling.</p>
+        </div>
+      </div>
+
+      <p class="rev-link"><a href="https://www.google.com/search?q=The+Bellmore+Barber+Bellmore+NY+reviews" target="_blank" rel="noopener">Read all 73 reviews on Google →</a></p>
+    </div>
+  </section>
+
+  <!-- ===================== VISIT / HOURS / MAP ===================== -->
+  <section class="visit" id="visit">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Come In</span>
+        <h2>Visit The Shop</h2>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-info">
+          <div class="info-block">
+            <h3>Where We Are</h3>
+            <p>2696B Merrick Road<br />Bellmore, NY 11710</p>
+            <p class="info-small">Located in the Mike Walsh State Farm plaza.</p>
+            <a class="btn btn-navy" href="https://www.google.com/maps/dir/?api=1&destination=The+Bellmore+Barber+2696+Merrick+Rd+Bellmore+NY+11710" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+
+          <div class="info-block">
+            <h3>Contact</h3>
+            <p><a href="tel:+15164309067">(516) 430-9067</a></p>
+            <p><a href="https://barbershopbellmore.com" target="_blank" rel="noopener">barbershopbellmore.com</a></p>
+          </div>
+
+          <div class="info-block">
+            <h3>Hours</h3>
+            <!-- These hours came from the Google listing. Double check them
+                 and edit the days below if anything is off. -->
+            <ul class="hours-list" id="hoursList">
+              <li data-day="1"><span>Monday</span><span>11 AM - 9 PM</span></li>
+              <li data-day="2"><span>Tuesday</span><span>8 PM - 10 PM</span></li>
+              <li data-day="3"><span>Wednesday</span><span>11 AM - 9 PM</span></li>
+              <li data-day="4"><span>Thursday</span><span>11 AM - 9 PM</span></li>
+              <li data-day="5"><span>Friday</span><span>8 AM - 10 PM</span></li>
+              <li data-day="6"><span>Saturday</span><span>11 AM - 9 PM</span></li>
+              <li data-day="0"><span>Sunday</span><span>11 AM - 9 PM</span></li>
+            </ul>
+            <p class="open-now" id="openNow"></p>
+          </div>
+
+          <div class="info-block">
+            <h3>Good To Know</h3>
+            <ul class="amenities">
+              <li>Accepts walk ins</li>
+              <li>Great for kids</li>
+              <li>Wheelchair accessible</li>
+              <li>Restroom</li>
+              <li>NFC mobile payments</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="visit-map">
+          <!-- Google Maps embed, no API key needed -->
+          <iframe
+            title="Map to The Bellmore Barber"
+            src="https://maps.google.com/maps?q=The%20Bellmore%20Barber%202696%20Merrick%20Rd%20Bellmore%20NY%2011710&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- storefront strip -->
+    <div class="storefront">
+      <img src="Exterior_bellmore-barber.png" alt="The Bellmore Barber storefront at night with the sign lit up" loading="lazy" />
+      <div class="storefront-cap">Come find us on Merrick Road. You cannot miss the sign.</div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img class="footer-logo" src="BellmoreBarber-lo_transgo.png" alt="The Bellmore Barber" />
+      <div class="footer-cols">
+        <div>
+          <h4>Visit</h4>
+          <p>2696B Merrick Road<br />Bellmore, NY 11710</p>
+        </div>
+        <div>
+          <h4>Call</h4>
+          <p><a href="tel:+15164309067">(516) 430-9067</a></p>
+        </div>
+        <div>
+          <h4>Menu</h4>
+          <p>
+            <a href="#about">The Shop</a><br />
+            <a href="#services">Services</a><br />
+            <a href="#gallery">Gallery</a><br />
+            <a href="#reviews">Reviews</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> The Bellmore Barber. Est. 2022. Bellmore, NY.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
